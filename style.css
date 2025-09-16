@@ -1,0 +1,80 @@
+/* header section style */
+nav{
+    gap: 20px;
+    display: flex;
+    justify-content: space-between;
+    text-align: center;
+    align-items: center;
+    padding-left: 100px;
+    padding-right: 30px;
+    padding-top: 42px;
+
+    
+
+}
+.nav-items{
+    width:380px;
+    height: 17px;
+    gap: 20px;
+    display: flex;
+    justify-content: space-around;
+    
+
+}
+a{
+    text-decoration: none;
+    color: rgba(80, 80, 80, 1);
+}
+/* banner section style */
+.banner{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    text-align: center;
+    align-items: center;
+    
+    width: 1440px;
+    height: 536px;
+    margin-top: 100px;
+    margin-left: 28px;
+    margin-right: 28px;
+    background-color: rgba(247, 246, 240, 1);
+    
+}
+/* Season Collections section style */
+.season-collections{
+    display: flex;
+    flex-direction: row;
+    text-align: center;
+    gap: 24px;
+    margin-left: 128px;
+    margin-right: 128px;
+    
+}
+.title{
+    text-align: center;
+    font-size: 48px;
+}
+.sub-title{
+    font-size: 32px;
+}
+button{
+    border-radius: 20px;
+    background-color: rgba(247, 246, 240, 1);
+    border-style: none;
+    font-size: 20px;
+}
+/* Our Best Seller section style */
+.best-seller-cards{
+    display: flex;
+    flex-direction: row;
+    gap: 30px;
+    padding-left: 128px;
+    padding-right: 128px;
+    padding-bottom: 167px;
+    text-align: center;
+    color: rgba(0, 0, 0, 1);
+
+}
+
+
